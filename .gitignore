@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PCBAIDesigner local caches and generated projects
+.skidl_cache/
+output/
+*.erc
+*.log
+

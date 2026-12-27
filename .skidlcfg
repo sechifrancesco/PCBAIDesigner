@@ -1,5 +1,8 @@
 {
   "tool": "kicad10",
+  "skidl_storage_dir": ".skidl_cache",
+  "pickle_dir": ".skidl_cache/lib_pickle_dir",
+  "part_search_db_dir": ".skidl_cache",
   "lib_search_paths": {
     "kicad10": [
       ".",

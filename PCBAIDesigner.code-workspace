@@ -4,5 +4,12 @@
 			"path": "."
 		}
 	],
-	"settings": {}
+	"settings": {
+		"python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+		"python.envFile": "${workspaceFolder}/.env",
+		"python.terminal.useEnvFile": true,
+		"terminal.integrated.env.windows": {
+			"UV_ENV_FILE": ".env"
+		}
+	}
 }

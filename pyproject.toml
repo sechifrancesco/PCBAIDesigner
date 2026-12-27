@@ -1,7 +1,7 @@
 [project]
 name = "pcbaidesigner"
 version = "0.1.0"
-description = "Add your description here"
+description = "This tool allows the creation of a PCB using an AI agent"
 readme = "README.md"
 authors = [
     { name = "Francesco Sechi", email = "sechi.francesco@gmail.com" }
