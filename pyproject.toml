@@ -6,8 +6,10 @@ readme = "README.md"
 authors = [
     { name = "Francesco Sechi", email = "sechi.francesco@gmail.com" }
 ]
-requires-python = ">=3.15"
-dependencies = []
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "skidl>=3.1.0",
+]
 
 [project.scripts]
 pcbaidesigner = "pcbaidesigner:main"
@@ -15,3 +17,6 @@ pcbaidesigner = "pcbaidesigner:main"
 [build-system]
 requires = ["uv_build>=0.13.8,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+python-preference = "only-system"

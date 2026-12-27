@@ -1,0 +1,27 @@
+{
+  "tool": "kicad10",
+  "lib_search_paths": {
+    "kicad10": [
+      ".",
+      "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\symbols"
+    ],
+    "kicad9": ["."],
+    "kicad8": ["."],
+    "kicad7": ["."],
+    "kicad6": ["."],
+    "kicad5": ["."],
+    "spice": ["."]
+  },
+  "footprint_search_paths": {
+    "kicad10": [
+      "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\template"
+    ],
+    "kicad9": [""],
+    "kicad8": [""],
+    "kicad7": [""],
+    "kicad6": [""],
+    "kicad5": [""],
+    "skidl": [""],
+    "spice": [""]
+  }
+}
