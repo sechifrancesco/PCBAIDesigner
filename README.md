@@ -53,7 +53,7 @@ Below is a complete **ATtiny85 I2C sensor node** (`attiny85_sensor_node` — 15 
 1. **Clone the repository and sync dependencies with `uv`:**
 
    ```powershell
-   git clone <your-repo-url>
+   git clone https://github.com/sechifrancesco/PCBAIDesigner.git
    cd PCBAIDesigner
    uv sync
    ```
